@@ -1,0 +1,96 @@
+# ===============================
+# 🧠 Python & Machine Learning
+# ===============================
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Logs
+*.log
+logs/
+*.tmp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+
+# ===============================
+# ⚙️ Environment & Config
+# ===============================
+.env
+.env.*
+*.json
+*.yaml
+*.yml
+
+# ===============================
+# 🧩 Machine Learning Artifacts
+# ===============================
+*.h5
+*.pkl
+*.joblib
+*.ckpt
+*.tflite
+*.pb
+*.onnx
+*.npy
+*.npz
+*.csv
+*.dat
+*.model
+*.weights
+*.pth
+*.pt
+
+# ===============================
+# 📦 Build / Distribution
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# ===============================
+# 🧰 IDE / OS files
+# ===============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 📸 Other Large Data Files
+# ===============================
+datasets/
+data/
+outputs/
+media/
+results/
+checkpoints/
+
+# ===============================
+# 🚫 Misc
+# ===============================
+*.bak
+*.swp
+*.swo
